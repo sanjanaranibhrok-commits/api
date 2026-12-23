@@ -11,7 +11,7 @@ const getstudentdata = async (req, res) => {
         res.status(200).send({
             status: 200,
             message: "Student data fetched successfully",
-            "data": result
+            data: result
         });
 
     } catch (error) {

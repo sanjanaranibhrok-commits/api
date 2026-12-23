@@ -1,9 +1,9 @@
 const express = require("express");
 const router = express.Router();
 
-const st=require('../Controller/studentcontroller')
-const th=require('../Controller/teachercontroller')
-const cd=require('../Controller/coursecontroller')
+const st=require('../controller/studentcontroller')
+const th=require('../controller/teachercontroller')
+const cd=require('../controller/coursecontroller')
 
 router.get("/getstudent",st.getstudentdata)
 router.post("/insertstudent",st.insertstudentdata)
